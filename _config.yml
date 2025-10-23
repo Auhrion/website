@@ -1,0 +1,14 @@
+# Site settings
+title: Hyperscope Strategy
+description: Shifting the world towards the age of Aquarius
+baseurl: ""
+url: ""
+
+# Build settings
+markdown: kramdown
+theme: minima
+
+# Exclude from processing
+exclude:
+  - .github/
+  - README.md
